@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Soul Band</title>
+  <meta name="description" content="Coral profissional para casamentos e eventos. Viva uma experiência musical inesquecível com a Wedding Soul Band.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Segoe+UI&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cor-primaria: #8338ec;
+      --cor-secundaria: #ffbe0b;
+      --cor-fundo: #fff9f0;
+      --texto: #2d2d2d;
+      --destaque: #fff;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--cor-fundo);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('https://via.placeholder.com/1600x600?text=Wedding+Soul+Band') center/cover no-repeat;
+      color: var(--destaque);
+      padding: 5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: var(--cor-secundaria);
+    }
+
+    nav a {
+      padding: 1rem;
+      color: var(--texto);
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    nav a:hover {
+      background: var(--cor-primaria);
+      color: var(--destaque);
+    }
+
+    main {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--cor-primaria);
+      margin-bottom: 1rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    details {
+      border: 1px solid #ccc;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    summary {
+      font-weight: bold;
+      font-size: 1.1rem;
+      cursor: pointer;
+      color: var(--cor-primaria);
+    }
+
+    iframe {
+      width: 100%;
+      height: 315px;
+      margin: 1rem 0;
+      border: none;
+      border-radius: 8px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .depoimentos blockquote {
+      margin: 1rem 0;
+      padding: 1rem;
+      background: #f3f3f3;
+      border-left: 4px solid var(--cor-primaria);
+      border-radius: 4px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: var(--cor-primaria);
+      color: var(--destaque);
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .cta-button:hover {
+      background: #6a1ec2;
+    }
+
+    .whatsapp-fixo {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 100;
+    }
+
+    .whatsapp-fixo img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .whatsapp-fixo img:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background: var(--cor-primaria);
+      color: var(--destaque);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header role="banner">
+    <h1>Wedding Soul Band</h1>
+    <p>Música com alma para o seu grande dia</p>
+  </header>
+
+  <nav role="navigation" aria-label="Navegação principal">
+    <a href="#sobre">Quem Somos</a>
+    <a href="#pacotes">Pacotes</a>
+    <a href="#adicionais">Adicionais</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main role="main">
+    <section id="sobre">
+      <h2>Quem Somos</h2>
+      <p>A <strong>Wedding Soul Band</strong> é um grupo musical especializado em casamentos, formaturas, cultos e eventos especiais. Nossa proposta é emocionar com música de alta qualidade, combinando técnica vocal, instrumental e presença cênica.</p>
+      <p>Veja um pouco do nosso trabalho:</p>
+      <iframe src="https://www.youtube.com/embed/s6yWo4NDpYo" title="Apresentação Wedding Soul Band" loading="lazy" allowfullscreen></iframe>
+    </section>
+
+    <section id="pacotes">
+      <h2>Pacotes</h2>
+      <details><summary>🎵 Pacote Bronze</summary>
+        <p>Formação básica para cerimônias íntimas e elegantes.</p>
+        <ul>
+          <li>3 vozes</li>
+          <li>Teclado</li>
+          <li>Som para cerimônia</li>
+        </ul>
+      </details>
+      <details><summary>🎵 Pacote Prata</summary>
+        <p>Inclui o romantismo do violino.</p>
+        <ul>
+          <li>3 vozes</li>
+          <li>Teclado</li>
+          <li>Violino</li>
+          <li>Som para cerimônia</li>
+        </ul>
+      </details>
+      <details><summary>🎵 Pacote Gold</summary>
+        <p>Mais harmonia e sofisticação com violão e sax.</p>
+        <ul>
+          <li>4 vozes</li>
+          <li>Teclado</li>
+          <li>Violão</li>
+          <li>Saxofone</li>
+          <li>Som completo</li>
+        </ul>
+      </details>
+      <details><summary>🎵 Pacote Platinum</summary>
+        <p>Experiência musical inesquecível com coral completo.</p>
+        <ul>
+          <li>6 vozes</li>
+          <li>Teclado</li>
+          <li>Violino</li>
+          <li>Saxofone</li>
+          <li>Som completo</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="adicionais">
+      <h2>Adicionais</h2>
+      <ul>
+        <li>🎤 Voz extra – R$400</li>
+        <li>🎻 Violoncelo – R$350</li>
+        <li>🥁 Bateria – R$400</li>
+        <li>🎼 Flauta transversal – R$400</li>
+        <li>🎹 Sanfona – R$400</li>
+        <li>🎸 Guitarra – R$300</li>
+        <li>🎵 Baixo – R$300</li>
+        <li>🎺 Trompete – R$300 cada</li>
+      </ul>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria</h2>
+      <div class="gallery">
+        <img src="https://via.placeholder.com/200x130?text=Show+1" alt="Apresentação ao vivo 1" loading="lazy">
+        <img src="https://via.placeholder.com/200x130?text=Coral+2" alt="Coral cantando" loading="lazy">
+        <img src="https://via.placeholder.com/200x130?text=Violino" alt="Músico tocando violino" loading="lazy">
+        <img src="https://via.placeholder.com/200x130?text=Casamento" alt="Cerimônia de casamento" loading="lazy">
+      </div>
+    </section>
+
+    <section id="depoimentos" class="depoimentos">
+      <h2>Depoimentos</h2>
+      <blockquote>
+        "Foi simplesmente mágico! A música emocionou a todos! Obrigada por tornar nosso momento ainda mais especial!"<br>
+        <strong>– Juliana & Marcos</strong>
+      </blockquote>
+      <blockquote>
+        "Profissionais incríveis, voz e presença impecáveis. Todo mundo elogiou!"<br>
+        <strong>– Carolina & Tiago</strong>
+      </blockquote>
+    </section>
+
+    <section id="contato">
+      <h2>Vamos conversar?</h2>
+      <p>Confira disponibilidade e tire dúvidas:</p>
+      <p><strong>📱 +55 31 99788-8671 (Daniel F.)</strong></p>
+      <p><strong>Atendemos em Belo Horizonte e região metropolitana.</strong></p>
+      <p><strong>Realizamos Casamentos, Formaturas, Culto Ecumênico e festas empresariais.</strong></p>
+      <a class="cta-button" href="https://wa.me/5531997888671?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20pacotes%20do%20coral." target="_blank">Fale no WhatsApp</a>
+      <p style="margin-top:1rem;">Siga no Instagram:</p>
+      <a href="https://www.instagram.com/weddingsoulband" target="_blank" aria-label="Instagram Wedding Soul Band">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" width="48" height="48" loading="lazy" />
+      </a>
+    </section>
+  </main>
+
+  <a class="whatsapp-fixo" href="https://wa.me/5531997888671?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20pacotes%20do%20coral." target="_blank" aria-label="Fale conosco no WhatsApp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+  </a>
+
+  <footer>
+    <p>&copy; 2025 Wedding Soul Band | <a href="https://www.instagram.com/weddingsoulband" style="color: white;">@weddingsoulband</a></p>
+  </footer>
+
+</body>
+</html>
